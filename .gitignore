@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Audio files (temporary)
+*.wav
+*.mp3
+*.ogg
+temp_audio_*
+demo_recording.*
+
+# Model files
+*.bin
+*.gguf
+models/
+
+# Data
+data/
+*.csv
+*.json
+
+# Documentation build
+docs/_build/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.production.local
+
+# Langfuse
+.langfuse/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Monorepo enhancements
+# Ignore node_modules anywhere in the tree
+**/node_modules/
+# Ignore build/dist outputs anywhere
+**/build/
+**/dist/
+# Ignore any frontend env files in nested apps
+frontend/**/.env*
+# Ignore virtual environments anywhere
+**/.venv/
+**/venv/
+**/ENV/
+**/env/
